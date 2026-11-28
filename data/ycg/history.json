@@ -2699,6 +2699,29 @@
    "outcome": "cancelled",
    "metar": "METAR CYCG 271900Z 18008KT 8SM FEW005 FEW020 FEW032 SCT078 BKN220 07/06 A3009 RMK SF1SC1SC1AC1CI4 SC TR PRESFR SLP204",
    "recorded_at": "2026-11-27T20:49:22-07:00"
+  },
+  {
+   "date": "2026-11-28",
+   "flight": "AC8376",
+   "from": "YVR",
+   "to": "YCG",
+   "kind": "arrival",
+   "status": "arrived",
+   "status_text": "Arrived On time",
+   "sched_dep": "10:35",
+   "sched_arr": "11:43",
+   "dep_time": "10:26",
+   "arr_time": "11:35",
+   "dep_is_actual": true,
+   "arr_is_actual": true,
+   "parser": "flightstats-json",
+   "tail": "C-GJZF",
+   "equipment": "DH4",
+   "dep_delay_min": -9,
+   "arr_delay_min": -8,
+   "outcome": "on_time",
+   "metar": "METAR CYCG 281900Z 16006KT 100V180 15SM FEW018 SCT021 SCT025 BKN030 04/01 A3025 RMK SC2SC1SC1SC1 SLP261",
+   "recorded_at": "2026-11-28T12:18:46-07:00"
   }
  ]
 }
