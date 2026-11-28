@@ -1103,6 +1103,14 @@
    "text": "Cancelled",
    "prev": null,
    "at": "2026-11-27T11:52:01-07:00"
+  },
+  {
+   "date": "2026-11-28",
+   "flight": "8P451",
+   "status": "en_route",
+   "text": "En route",
+   "prev": null,
+   "at": "2026-11-28T10:28:57-07:00"
   }
  ]
 }
