@@ -2742,6 +2742,29 @@
    "outcome": "delayed",
    "metar": "METAR CYCG 281900Z 16006KT 100V180 15SM FEW018 SCT021 SCT025 BKN030 04/01 A3025 RMK SC2SC1SC1SC1 SLP261",
    "recorded_at": "2026-11-28T19:57:08-07:00"
+  },
+  {
+   "date": "2026-11-29",
+   "flight": "8P452",
+   "from": "YZZ",
+   "to": "YVR",
+   "kind": "departure",
+   "status": "cancelled",
+   "status_text": "Cancelled",
+   "sched_dep": "10:50",
+   "sched_arr": "12:13",
+   "dep_time": "10:50",
+   "arr_time": "12:13",
+   "dep_is_actual": false,
+   "arr_is_actual": false,
+   "parser": "flightstats-json",
+   "tail": "C-GPCE",
+   "equipment": "BEH",
+   "dep_delay_min": 0,
+   "arr_delay_min": 0,
+   "outcome": "cancelled",
+   "metar": "METAR CYCG 291800Z 00000KT 12SM FEW028 OVC084 02/01 A2992 RMK CF2AC6 DIST PCPN N VIS LWR N SLP150",
+   "recorded_at": "2026-11-29T12:42:03-07:00"
   }
  ]
 }
