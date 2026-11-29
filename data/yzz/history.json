@@ -2718,7 +2718,30 @@
    "arr_delay_min": 3,
    "outcome": "on_time",
    "metar": "METAR CYCG 281800Z 15005KT 15SM SCT021 04/02 A3025 RMK SC3 SLP261",
-   "recorded_at": "2026-11-28T12:18:46-07:00"
+   "recorded_at": "2026-11-28T17:43:20-07:00"
+  },
+  {
+   "date": "2026-11-28",
+   "flight": "8P452",
+   "from": "YZZ",
+   "to": "YVR",
+   "kind": "departure",
+   "status": "arrived",
+   "status_text": "Arrived Delayed by 19m",
+   "sched_dep": "11:35",
+   "sched_arr": "12:59",
+   "dep_time": "11:57",
+   "arr_time": "13:18",
+   "dep_is_actual": true,
+   "arr_is_actual": true,
+   "parser": "flightstats-json",
+   "tail": "C-GPCI",
+   "equipment": "SFB",
+   "dep_delay_min": 22,
+   "arr_delay_min": 19,
+   "outcome": "delayed",
+   "metar": "METAR CYCG 281900Z 16006KT 100V180 15SM FEW018 SCT021 SCT025 BKN030 04/01 A3025 RMK SC2SC1SC1SC1 SLP261",
+   "recorded_at": "2026-11-28T17:43:20-07:00"
   }
  ]
 }
