@@ -2767,7 +2767,7 @@
    "arr_delay_min": -6,
    "outcome": "on_time",
    "metar": "METAR CYCG 291900Z 02005KT 10SM FEW012 FEW026 OVC063 03/01 A2989 RMK CF1SC2SC6 CF TR PCPN DIST W-NW SLP140",
-   "recorded_at": "2026-11-29T18:37:54-07:00"
+   "recorded_at": "2026-11-29T20:17:49-07:00"
   },
   {
    "date": "2026-11-29",
@@ -2790,7 +2790,7 @@
    "arr_delay_min": -5,
    "outcome": "on_time",
    "metar": "SPECI CYCG 291918Z 01004KT 8SM -RA FEW010 OVC050 03/01 A2989 RMK CF1SC8 SLP137",
-   "recorded_at": "2026-11-29T18:37:54-07:00"
+   "recorded_at": "2026-11-29T20:17:49-07:00"
   }
  ]
 }

@@ -2764,7 +2764,7 @@
    "arr_delay_min": 73,
    "outcome": "delayed",
    "metar": "METAR CYCG 291700Z 22002KT 15SM FEW001 SCT022 BKN068 OVC078 01/01 A2992 RMK SF2SF1AC6AC2 DIST PCPN NW SLP150",
-   "recorded_at": "2026-11-29T18:37:54-07:00"
+   "recorded_at": "2026-11-29T20:17:49-07:00"
   },
   {
    "date": "2026-11-29",
@@ -2787,7 +2787,7 @@
    "arr_delay_min": 0,
    "outcome": "cancelled",
    "metar": "METAR CYCG 291800Z 00000KT 12SM FEW028 OVC084 02/01 A2992 RMK CF2AC6 DIST PCPN N VIS LWR N SLP150",
-   "recorded_at": "2026-11-29T18:37:54-07:00"
+   "recorded_at": "2026-11-29T20:17:49-07:00"
   }
  ]
 }
