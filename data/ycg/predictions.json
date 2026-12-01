@@ -6342,6 +6342,36 @@
     "model"
    ],
    "at": "2026-12-01T10:38:58.783Z"
+  },
+  {
+   "date": "2026-12-01",
+   "flight": "AC8376",
+   "lead": 3,
+   "lead_h": 2.8,
+   "p": 0.8293,
+   "range": null,
+   "base": 0.35,
+   "sources": [
+    "METAR",
+    "TAF",
+    "model"
+   ],
+   "at": "2026-12-01T15:54:59.839Z"
+  },
+  {
+   "date": "2026-12-01",
+   "flight": "AC8377",
+   "lead": 6,
+   "lead_h": 3.33,
+   "p": 0.8328,
+   "range": null,
+   "base": 0.35,
+   "sources": [
+    "METAR",
+    "TAF",
+    "model"
+   ],
+   "at": "2026-12-01T15:54:59.839Z"
   }
  ]
 }
