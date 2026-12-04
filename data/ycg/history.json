@@ -2951,7 +2951,7 @@
    "arr_delay_min": -20,
    "outcome": "on_time",
    "metar": "METAR CYCG 031900Z VRB02KT 14SM FEW004 FEW008 FEW026 BKN072 03/02 A2987 RMK SF1SF1SC1AC7 SF TR SF TR SC TR SLP133",
-   "recorded_at": "2026-12-03T14:27:09-07:00"
+   "recorded_at": "2026-12-03T17:57:50-07:00"
   },
   {
    "date": "2026-12-03",
@@ -2974,7 +2974,7 @@
    "arr_delay_min": -9,
    "outcome": "on_time",
    "metar": "METAR CYCG 031900Z VRB02KT 14SM FEW004 FEW008 FEW026 BKN072 03/02 A2987 RMK SF1SF1SC1AC7 SF TR SF TR SC TR SLP133",
-   "recorded_at": "2026-12-03T14:27:09-07:00"
+   "recorded_at": "2026-12-03T17:57:50-07:00"
   }
  ]
 }
