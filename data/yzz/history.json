@@ -3018,6 +3018,29 @@
    "outcome": "cancelled",
    "metar": "METAR CYCG 041800Z 03004KT 360V060 12SM SCT015 BKN032 BKN067 OVC200 04/01 A3016 RMK CF3SC5AC1CI1 AC TR CI TR SLP232",
    "recorded_at": "2026-12-04T20:31:41-07:00"
+  },
+  {
+   "date": "2026-12-05",
+   "flight": "8P451",
+   "from": "YVR",
+   "to": "YZZ",
+   "kind": "arrival",
+   "status": "arrived",
+   "status_text": "Arrived On time",
+   "sched_dep": "09:45",
+   "sched_arr": "11:02",
+   "dep_time": "09:44",
+   "arr_time": "10:59",
+   "dep_is_actual": true,
+   "arr_is_actual": true,
+   "parser": "flightstats-json",
+   "tail": "C-GPCF",
+   "equipment": "SFB",
+   "dep_delay_min": -1,
+   "arr_delay_min": -3,
+   "outcome": "on_time",
+   "metar": "METAR CYCG 051800Z 36006KT 4SM BR SCT005 BKN023 01/01 A3037 RMK CF3SC2 VIS N 15 SLP306",
+   "recorded_at": "2026-12-05T12:40:40-07:00"
   }
  ]
 }
