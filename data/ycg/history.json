@@ -2997,7 +2997,7 @@
    "arr_delay_min": 70,
    "outcome": "delayed",
    "metar": "METAR CYCG 041900Z 02007KT 320V060 10SM SCT018 BKN032 BKN070 05/02 A3015 RMK SC3SC4AC1 SLP229",
-   "recorded_at": "2026-12-04T19:24:30-07:00"
+   "recorded_at": "2026-12-04T20:31:41-07:00"
   },
   {
    "date": "2026-12-04",
@@ -3020,7 +3020,7 @@
    "arr_delay_min": 66,
    "outcome": "delayed",
    "metar": "METAR CYCG 041900Z 02007KT 320V060 10SM SCT018 BKN032 BKN070 05/02 A3015 RMK SC3SC4AC1 SLP229",
-   "recorded_at": "2026-12-04T19:24:30-07:00"
+   "recorded_at": "2026-12-04T20:31:41-07:00"
   }
  ]
 }
