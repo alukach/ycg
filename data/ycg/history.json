@@ -3021,6 +3021,29 @@
    "outcome": "delayed",
    "metar": "METAR CYCG 041900Z 02007KT 320V060 10SM SCT018 BKN032 BKN070 05/02 A3015 RMK SC3SC4AC1 SLP229",
    "recorded_at": "2026-12-04T20:31:41-07:00"
+  },
+  {
+   "date": "2026-12-05",
+   "flight": "AC8376",
+   "from": "YVR",
+   "to": "YCG",
+   "kind": "arrival",
+   "status": "cancelled",
+   "status_text": "Cancelled",
+   "sched_dep": "10:35",
+   "sched_arr": "11:43",
+   "dep_time": "10:35",
+   "arr_time": null,
+   "dep_is_actual": false,
+   "arr_is_actual": false,
+   "parser": "flightstats-json",
+   "tail": "C-GGMI",
+   "equipment": "DH4",
+   "dep_delay_min": 0,
+   "arr_delay_min": null,
+   "outcome": "cancelled",
+   "metar": "SPECI CYCG 051751Z 36006KT 3SM BR SCT005 BKN023 01/01 A3037 RMK CF3SC3 VIS N 15 SLP306",
+   "recorded_at": "2026-12-05T10:54:36-07:00"
   }
  ]
 }
