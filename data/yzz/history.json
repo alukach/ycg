@@ -2994,7 +2994,7 @@
    "arr_delay_min": 0,
    "outcome": "cancelled",
    "metar": "SPECI CYCG 041724Z 02004KT 350V080 9SM FEW015 BKN028 BKN062 BKN090 04/01 A3016 RMK SC2SC3SC1AC1 VIS HYR NW-N LO CLD DNWND SLP230",
-   "recorded_at": "2026-12-04T13:04:56-07:00"
+   "recorded_at": "2026-12-04T19:24:30-07:00"
   },
   {
    "date": "2026-12-04",
@@ -3017,7 +3017,7 @@
    "arr_delay_min": 0,
    "outcome": "cancelled",
    "metar": "METAR CYCG 041800Z 03004KT 360V060 12SM SCT015 BKN032 BKN067 OVC200 04/01 A3016 RMK CF3SC5AC1CI1 AC TR CI TR SLP232",
-   "recorded_at": "2026-12-04T13:04:56-07:00"
+   "recorded_at": "2026-12-04T19:24:30-07:00"
   }
  ]
 }
