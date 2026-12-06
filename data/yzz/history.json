@@ -3040,7 +3040,30 @@
    "arr_delay_min": -3,
    "outcome": "on_time",
    "metar": "METAR CYCG 051800Z 36006KT 4SM BR SCT005 BKN023 01/01 A3037 RMK CF3SC2 VIS N 15 SLP306",
-   "recorded_at": "2026-12-05T12:40:40-07:00"
+   "recorded_at": "2026-12-05T18:14:22-07:00"
+  },
+  {
+   "date": "2026-12-05",
+   "flight": "8P452",
+   "from": "YZZ",
+   "to": "YVR",
+   "kind": "departure",
+   "status": "arrived",
+   "status_text": "Arrived On time",
+   "sched_dep": "11:35",
+   "sched_arr": "12:59",
+   "dep_time": "11:30",
+   "arr_time": "12:49",
+   "dep_is_actual": true,
+   "arr_is_actual": true,
+   "parser": "flightstats-json",
+   "tail": "C-GPCF",
+   "equipment": "SFB",
+   "dep_delay_min": -5,
+   "arr_delay_min": -10,
+   "outcome": "on_time",
+   "metar": "SPECI CYCG 051834Z 36003KT 320V040 15SM FEW005 FEW024 SCT037 02/01 A3037 RMK CF1SC1SC2 CF TR SLP302",
+   "recorded_at": "2026-12-05T18:14:22-07:00"
   }
  ]
 }
