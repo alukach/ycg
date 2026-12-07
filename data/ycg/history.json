@@ -3089,7 +3089,7 @@
    "arr_delay_min": -14,
    "outcome": "on_time",
    "metar": "METAR CYCG 061900Z 00000KT 10SM FEW006 OVC035 02/M01 A3036 RMK SF1SC8 SF TR SLP301",
-   "recorded_at": "2026-12-06T18:29:04-07:00"
+   "recorded_at": "2026-12-06T20:16:51-07:00"
   },
   {
    "date": "2026-12-06",
@@ -3112,7 +3112,7 @@
    "arr_delay_min": 1,
    "outcome": "on_time",
    "metar": "METAR CYCG 061900Z 00000KT 10SM FEW006 OVC035 02/M01 A3036 RMK SF1SC8 SF TR SLP301",
-   "recorded_at": "2026-12-06T18:29:04-07:00"
+   "recorded_at": "2026-12-06T20:16:51-07:00"
   }
  ]
 }
