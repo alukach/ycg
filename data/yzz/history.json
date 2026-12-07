@@ -3086,7 +3086,30 @@
    "arr_delay_min": 75,
    "outcome": "delayed",
    "metar": "METAR CYCG 061700Z 00000KT 6SM BR FEW006 OVC036 02/01 A3036 RMK CF2SC6 SLP302",
-   "recorded_at": "2026-12-06T12:39:50-07:00"
+   "recorded_at": "2026-12-06T18:29:04-07:00"
+  },
+  {
+   "date": "2026-12-06",
+   "flight": "8P452",
+   "from": "YZZ",
+   "to": "YVR",
+   "kind": "departure",
+   "status": "arrived",
+   "status_text": "Arrived Delayed by 1h 22m",
+   "sched_dep": "10:50",
+   "sched_arr": "12:13",
+   "dep_time": "12:03",
+   "arr_time": "13:35",
+   "dep_is_actual": true,
+   "arr_is_actual": true,
+   "parser": "flightstats-json",
+   "tail": "C-GPCR",
+   "equipment": "BEH",
+   "dep_delay_min": 73,
+   "arr_delay_min": 82,
+   "outcome": "delayed",
+   "metar": "METAR CYCG 061800Z VRB02KT 10SM BKN006 OVC035 02/01 A3037 RMK CF1SC8 CF TR SLP304",
+   "recorded_at": "2026-12-06T18:29:04-07:00"
   }
  ]
 }

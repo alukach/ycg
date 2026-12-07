@@ -1303,6 +1303,14 @@
    "text": "En route",
    "prev": null,
    "at": "2026-12-06T12:39:50-07:00"
+  },
+  {
+   "date": "2026-12-06",
+   "flight": "8P452",
+   "status": "arrived",
+   "text": "Arrived at 13:35",
+   "prev": "en_route",
+   "at": "2026-12-06T18:29:04-07:00"
   }
  ]
 }
