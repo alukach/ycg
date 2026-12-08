@@ -3135,7 +3135,7 @@
    "arr_delay_min": null,
    "outcome": "cancelled",
    "metar": "METAR CYCG 071900Z 18008KT 15SM FEW008 FEW027 BKN035 OVC054 02/00 A3035 RMK SF1SC2SC4SC2 SF TR SLP299",
-   "recorded_at": "2026-12-07T15:44:59-07:00"
+   "recorded_at": "2026-12-07T17:57:53-07:00"
   },
   {
    "date": "2026-12-07",
@@ -3158,7 +3158,7 @@
    "arr_delay_min": 0,
    "outcome": "cancelled",
    "metar": "METAR CYCG 071900Z 18008KT 15SM FEW008 FEW027 BKN035 OVC054 02/00 A3035 RMK SF1SC2SC4SC2 SF TR SLP299",
-   "recorded_at": "2026-12-07T15:44:59-07:00"
+   "recorded_at": "2026-12-07T17:57:53-07:00"
   }
  ]
 }
