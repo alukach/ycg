@@ -1631,6 +1631,14 @@
    "text": "Arrived at 12:22",
    "prev": "delayed",
    "at": "2026-12-15T12:26:38-07:00"
+  },
+  {
+   "date": "2026-12-15",
+   "flight": "AC8377",
+   "status": "arrived",
+   "text": "Arrived at 14:02",
+   "prev": "delayed",
+   "at": "2026-12-15T22:23:56-07:00"
   }
  ]
 }
