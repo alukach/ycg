@@ -1439,6 +1439,22 @@
    "text": "Cancelled",
    "prev": null,
    "at": "2026-12-15T08:58:33-07:00"
+  },
+  {
+   "date": "2026-12-16",
+   "flight": "8P451",
+   "status": "arrived",
+   "text": "Arrived at 10:22",
+   "prev": null,
+   "at": "2026-12-16T13:35:16-07:00"
+  },
+  {
+   "date": "2026-12-16",
+   "flight": "8P452",
+   "status": "arrived",
+   "text": "Arrived at 12:15",
+   "prev": null,
+   "at": "2026-12-16T13:35:16-07:00"
   }
  ]
 }
