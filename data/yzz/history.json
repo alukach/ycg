@@ -3546,7 +3546,7 @@
    "arr_delay_min": -2,
    "outcome": "on_time",
    "metar": "METAR CYCG 161700Z 18003KT 15SM FEW004 BKN150 BKN220 M05/M05 A3026 RMK SF1AC6CI1 SF TR SLP274",
-   "recorded_at": "2026-12-16T13:35:16-07:00"
+   "recorded_at": "2026-12-16T18:36:25-07:00"
   },
   {
    "date": "2026-12-16",
@@ -3569,7 +3569,7 @@
    "arr_delay_min": 2,
    "outcome": "on_time",
    "metar": "METAR CYCG 161800Z 16003KT 15SM FEW005 SCT045 BKN130 M04/M04 A3026 RMK CF1SC1AC6 SLP273",
-   "recorded_at": "2026-12-16T13:35:16-07:00"
+   "recorded_at": "2026-12-16T18:36:25-07:00"
   }
  ]
 }
