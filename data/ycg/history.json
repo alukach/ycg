@@ -3687,7 +3687,30 @@
    "arr_delay_min": -18,
    "outcome": "on_time",
    "metar": "METAR CYCG 191900Z 16005KT 090V170 15SM FEW007 FEW015 BKN120 BKN200 02/01 A2982 RMK SF1SF1AC5CC1 SF TR SLP114",
-   "recorded_at": "2026-12-19T12:50:43-07:00"
+   "recorded_at": "2026-12-19T15:39:19-07:00"
+  },
+  {
+   "date": "2026-12-19",
+   "flight": "AC8377",
+   "from": "YCG",
+   "to": "YVR",
+   "kind": "departure",
+   "status": "arrived",
+   "status_text": "Arrived On time",
+   "sched_dep": "12:15",
+   "sched_arr": "13:29",
+   "dep_time": "12:02",
+   "arr_time": "13:16",
+   "dep_is_actual": true,
+   "arr_is_actual": true,
+   "parser": "flightstats-json",
+   "tail": "C-GJZF",
+   "equipment": "DH4",
+   "dep_delay_min": -13,
+   "arr_delay_min": -13,
+   "outcome": "on_time",
+   "metar": "METAR CYCG 191900Z 16005KT 090V170 15SM FEW007 FEW015 BKN120 BKN200 02/01 A2982 RMK SF1SF1AC5CC1 SF TR SLP114",
+   "recorded_at": "2026-12-19T15:39:19-07:00"
   }
  ]
 }
