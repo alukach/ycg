@@ -3641,7 +3641,7 @@
    "arr_delay_min": null,
    "outcome": "cancelled",
    "metar": "METAR CYCG 181900Z 13006KT 100V180 15SM FEW023 SCT034 BKN110 BKN240 04/03 A2988 RMK SC2SC1AC2CI1 CI TR SLP138",
-   "recorded_at": "2026-12-18T17:24:57-07:00"
+   "recorded_at": "2026-12-18T18:09:17-07:00"
   },
   {
    "date": "2026-12-18",
@@ -3664,7 +3664,7 @@
    "arr_delay_min": 0,
    "outcome": "cancelled",
    "metar": "METAR CYCG 181900Z 13006KT 100V180 15SM FEW023 SCT034 BKN110 BKN240 04/03 A2988 RMK SC2SC1AC2CI1 CI TR SLP138",
-   "recorded_at": "2026-12-18T17:24:57-07:00"
+   "recorded_at": "2026-12-18T18:09:17-07:00"
   }
  ]
 }
