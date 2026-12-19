@@ -1495,6 +1495,14 @@
    "text": "Cancelled",
    "prev": null,
    "at": "2026-12-18T14:06:52-07:00"
+  },
+  {
+   "date": "2026-12-19",
+   "flight": "8P451",
+   "status": "delayed",
+   "text": "Delayed 30 min (dep 10:00)",
+   "prev": null,
+   "at": "2026-12-19T09:15:28-07:00"
   }
  ]
 }
