@@ -8616,6 +8616,62 @@
     "model"
    ],
    "at": "2026-12-23T13:36:12.066Z"
+  },
+  {
+   "date": "2026-12-23",
+   "flight": "AC8376",
+   "lead": 1,
+   "lead_h": 0.29,
+   "p": 0.724,
+   "range": null,
+   "base": 0.4389,
+   "sources": [
+    "METAR",
+    "TAF",
+    "model"
+   ],
+   "at": "2026-12-23T18:25:29.944Z"
+  },
+  {
+   "date": "2026-12-23",
+   "flight": "AC8377",
+   "lead": 1,
+   "lead_h": 0.83,
+   "p": 0.7295,
+   "range": null,
+   "base": 0.4389,
+   "sources": [
+    "METAR",
+    "TAF",
+    "model"
+   ],
+   "at": "2026-12-23T18:25:29.944Z"
+  },
+  {
+   "date": "2026-12-25",
+   "flight": "AC8376",
+   "lead": 48,
+   "lead_h": 46.81,
+   "p": 0.6044,
+   "range": null,
+   "base": 0.436,
+   "sources": [
+    "model"
+   ],
+   "at": "2026-12-23T18:25:29.944Z"
+  },
+  {
+   "date": "2026-12-25",
+   "flight": "AC8377",
+   "lead": 48,
+   "lead_h": 47.41,
+   "p": 0.6123,
+   "range": null,
+   "base": 0.436,
+   "sources": [
+    "model"
+   ],
+   "at": "2026-12-23T18:25:29.944Z"
   }
  ]
 }

@@ -1767,6 +1767,22 @@
    "text": "Arrived at 13:26",
    "prev": null,
    "at": "2026-12-22T16:27:40-07:00"
+  },
+  {
+   "date": "2026-12-23",
+   "flight": "AC8376",
+   "status": "delayed",
+   "text": "Delayed 55 min (dep 11:30)",
+   "prev": null,
+   "at": "2026-12-23T11:25:23-07:00"
+  },
+  {
+   "date": "2026-12-23",
+   "flight": "AC8377",
+   "status": "delayed",
+   "text": "Delayed 55 min (dep 13:10)",
+   "prev": null,
+   "at": "2026-12-23T11:25:23-07:00"
   }
  ]
 }
