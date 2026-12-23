@@ -1783,6 +1783,22 @@
    "text": "Delayed 55 min (dep 13:10)",
    "prev": null,
    "at": "2026-12-23T11:25:23-07:00"
+  },
+  {
+   "date": "2026-12-23",
+   "flight": "AC8376",
+   "status": "cancelled",
+   "text": "Cancelled",
+   "prev": "delayed",
+   "at": "2026-12-23T16:20:24-07:00"
+  },
+  {
+   "date": "2026-12-23",
+   "flight": "AC8377",
+   "status": "cancelled",
+   "text": "Cancelled",
+   "prev": "delayed",
+   "at": "2026-12-23T16:20:24-07:00"
   }
  ]
 }
