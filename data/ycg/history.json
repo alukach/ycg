@@ -3871,7 +3871,7 @@
    "arr_delay_min": 103,
    "outcome": "cancelled",
    "metar": "METAR CYCG 231900Z 14003KT 7SM -SN FEW009 OVC039 M08/M09 A3036 RMK SF1SC8 SF TR SLP316",
-   "recorded_at": "2026-12-23T19:22:23-07:00"
+   "recorded_at": "2026-12-23T22:55:02-07:00"
   },
   {
    "date": "2026-12-23",
@@ -3894,7 +3894,7 @@
    "arr_delay_min": 37,
    "outcome": "cancelled",
    "metar": "METAR CYCG 231900Z 14003KT 7SM -SN FEW009 OVC039 M08/M09 A3036 RMK SF1SC8 SF TR SLP316",
-   "recorded_at": "2026-12-23T19:22:23-07:00"
+   "recorded_at": "2026-12-23T22:55:02-07:00"
   }
  ]
 }
