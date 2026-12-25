@@ -3917,7 +3917,7 @@
    "arr_delay_min": null,
    "outcome": "cancelled",
    "metar": "METAR CYCG 241900Z VRB02KT 1SM -SN VV022 M04/M05 A2985 RMK SN8 /S02/ SLP136",
-   "recorded_at": "2026-12-24T15:47:42-07:00"
+   "recorded_at": "2026-12-24T19:22:23-07:00"
   },
   {
    "date": "2026-12-24",
@@ -3940,7 +3940,7 @@
    "arr_delay_min": 0,
    "outcome": "cancelled",
    "metar": "SPECI CYCG 241913Z 13002KT 3/4SM -SN VV021 M04/M05 A2984 RMK SN8 SLP133",
-   "recorded_at": "2026-12-24T15:47:42-07:00"
+   "recorded_at": "2026-12-24T19:22:23-07:00"
   }
  ]
 }
