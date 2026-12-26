@@ -3987,6 +3987,29 @@
    "outcome": "cancelled",
    "metar": "METAR CYCG 251900Z 16004KT 7SM FEW006 OVC029 M00/M01 A2997 RMK ST2SC6 VIS LWR S + NW SLP170",
    "recorded_at": "2026-12-25T22:41:08-07:00"
+  },
+  {
+   "date": "2026-12-26",
+   "flight": "AC8376",
+   "from": "YVR",
+   "to": "YCG",
+   "kind": "arrival",
+   "status": "cancelled",
+   "status_text": "Cancelled",
+   "sched_dep": "10:35",
+   "sched_arr": "11:43",
+   "dep_time": "10:35",
+   "arr_time": null,
+   "dep_is_actual": false,
+   "arr_is_actual": false,
+   "parser": "flightstats-json",
+   "tail": "C-GGMU",
+   "equipment": "DH4",
+   "dep_delay_min": 0,
+   "arr_delay_min": null,
+   "outcome": "cancelled",
+   "recorded_at": "2026-12-26T10:07:26-07:00",
+   "metar": null
   }
  ]
 }
