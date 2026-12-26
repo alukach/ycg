@@ -4008,8 +4008,31 @@
    "dep_delay_min": 0,
    "arr_delay_min": null,
    "outcome": "cancelled",
-   "recorded_at": "2026-12-26T10:07:26-07:00",
-   "metar": null
+   "metar": "SPECI CYCG 261842Z 12003KT 1 1/2SM -SN VV013 00/M00 A2992 RMK SN8 SLP151",
+   "recorded_at": "2026-12-26T13:49:31-07:00"
+  },
+  {
+   "date": "2026-12-26",
+   "flight": "AC8377",
+   "from": "YCG",
+   "to": "YVR",
+   "kind": "departure",
+   "status": "cancelled",
+   "status_text": "Cancelled",
+   "sched_dep": "12:15",
+   "sched_arr": "13:29",
+   "dep_time": null,
+   "arr_time": "13:29",
+   "dep_is_actual": false,
+   "arr_is_actual": false,
+   "parser": "flightstats-json",
+   "tail": "C-GGMU",
+   "equipment": "DH4",
+   "dep_delay_min": null,
+   "arr_delay_min": 0,
+   "outcome": "cancelled",
+   "metar": "METAR CYCG 261900Z 11002KT 1SM -SN VV013 00/M00 A2991 RMK SN8 SLP148",
+   "recorded_at": "2026-12-26T13:49:31-07:00"
   }
  ]
 }

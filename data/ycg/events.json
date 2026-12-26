@@ -1839,6 +1839,14 @@
    "text": "Cancelled",
    "prev": null,
    "at": "2026-12-26T10:07:26-07:00"
+  },
+  {
+   "date": "2026-12-26",
+   "flight": "AC8377",
+   "status": "cancelled",
+   "text": "Cancelled",
+   "prev": null,
+   "at": "2026-12-26T13:49:31-07:00"
   }
  ]
 }
