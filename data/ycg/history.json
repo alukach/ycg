@@ -4009,7 +4009,7 @@
    "arr_delay_min": null,
    "outcome": "cancelled",
    "metar": "SPECI CYCG 261842Z 12003KT 1 1/2SM -SN VV013 00/M00 A2992 RMK SN8 SLP151",
-   "recorded_at": "2026-12-26T18:20:59-07:00"
+   "recorded_at": "2026-12-26T22:30:57-07:00"
   },
   {
    "date": "2026-12-26",
@@ -4032,7 +4032,7 @@
    "arr_delay_min": 0,
    "outcome": "cancelled",
    "metar": "METAR CYCG 261900Z 11002KT 1SM -SN VV013 00/M00 A2991 RMK SN8 SLP148",
-   "recorded_at": "2026-12-26T18:20:59-07:00"
+   "recorded_at": "2026-12-26T22:30:57-07:00"
   }
  ]
 }
