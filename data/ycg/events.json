@@ -1847,6 +1847,22 @@
    "text": "Cancelled",
    "prev": null,
    "at": "2026-12-26T13:49:31-07:00"
+  },
+  {
+   "date": "2026-12-27",
+   "flight": "AC8376",
+   "status": "arrived",
+   "text": "Arrived at 12:54",
+   "prev": null,
+   "at": "2026-12-27T14:35:06-07:00"
+  },
+  {
+   "date": "2026-12-27",
+   "flight": "AC8377",
+   "status": "en_route",
+   "text": "En route",
+   "prev": null,
+   "at": "2026-12-27T14:35:06-07:00"
   }
  ]
 }
