@@ -9096,6 +9096,36 @@
     "ensemble"
    ],
    "at": "2026-12-27T21:35:12.356Z"
+  },
+  {
+   "date": "2026-12-28",
+   "flight": "AC8376",
+   "lead": 3,
+   "lead_h": 2.32,
+   "p": 0.4159,
+   "range": null,
+   "base": 0.4611,
+   "sources": [
+    "METAR",
+    "TAF",
+    "model"
+   ],
+   "at": "2026-12-28T16:24:04.809Z"
+  },
+  {
+   "date": "2026-12-28",
+   "flight": "AC8377",
+   "lead": 3,
+   "lead_h": 2.85,
+   "p": 0.4276,
+   "range": null,
+   "base": 0.4611,
+   "sources": [
+    "METAR",
+    "TAF",
+    "model"
+   ],
+   "at": "2026-12-28T16:24:04.809Z"
   }
  ]
 }

@@ -3940,6 +3940,34 @@
    "recorded_at": "2026-12-24T22:47:46-07:00"
   },
   {
+   "date": "2026-12-25",
+   "flight": "8P451",
+   "from": "YVR",
+   "to": "YZZ",
+   "kind": "arrival",
+   "status": "unknown",
+   "sched_dep": "09:15",
+   "sched_arr": "10:31",
+   "outcome": "unknown",
+   "parser": "none",
+   "recorded_at": "2026-12-28T09:23:41-07:00",
+   "metar": "METAR CYCG 251730Z 13003KT 5SM BR SCT006 SCT013 BKN030 OVC050 M02/M02 A2994 RMK ST3SF1SC4SC1 SF TR SLP164"
+  },
+  {
+   "date": "2026-12-25",
+   "flight": "8P452",
+   "from": "YZZ",
+   "to": "YVR",
+   "kind": "departure",
+   "status": "unknown",
+   "sched_dep": "10:55",
+   "sched_arr": "12:11",
+   "outcome": "unknown",
+   "parser": "none",
+   "recorded_at": "2026-12-28T09:23:41-07:00",
+   "metar": "METAR CYCG 251800Z 14003KT 090V170 4SM BR FEW006 SCT013 BKN032 OVC041 M01/M01 A2995 RMK ST2SF1SC4SC1 SLP166"
+  },
+  {
    "date": "2026-12-26",
    "flight": "8P451",
    "from": "YVR",
