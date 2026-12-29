@@ -4125,6 +4125,29 @@
    "outcome": "on_time",
    "metar": "METAR CYCG 281900Z 14002KT 15SM FEW001 FEW018 FEW027 BKN120 BKN240 M00/M00 A2996 RMK ST1SC1SC1AC4CI1 ST TR MIFG OVR RVR S-W SLP166",
    "recorded_at": "2026-12-28T23:56:43-07:00"
+  },
+  {
+   "date": "2026-12-29",
+   "flight": "AC8376",
+   "from": "YVR",
+   "to": "YCG",
+   "kind": "arrival",
+   "status": "arrived",
+   "status_text": "Arrived On time",
+   "sched_dep": "10:35",
+   "sched_arr": "11:43",
+   "dep_time": "10:25",
+   "arr_time": "11:32",
+   "dep_is_actual": true,
+   "arr_is_actual": true,
+   "parser": "flightstats-json",
+   "tail": "C-GGNY",
+   "equipment": "DH4",
+   "dep_delay_min": -10,
+   "arr_delay_min": -11,
+   "outcome": "on_time",
+   "metar": "METAR CYCG 291900Z 00000KT 7SM -SN FEW010 FEW022 BKN039 01/M00 A2961 RMK SF1SC1SC7 SF TR SC TR VIS LWR S SLP046",
+   "recorded_at": "2026-12-29T12:23:12-07:00"
   }
  ]
 }
