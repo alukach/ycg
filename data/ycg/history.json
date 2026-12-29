@@ -4101,7 +4101,7 @@
    "arr_delay_min": -10,
    "outcome": "on_time",
    "metar": "METAR CYCG 281900Z 14002KT 15SM FEW001 FEW018 FEW027 BKN120 BKN240 M00/M00 A2996 RMK ST1SC1SC1AC4CI1 ST TR MIFG OVR RVR S-W SLP166",
-   "recorded_at": "2026-12-28T21:11:03-07:00"
+   "recorded_at": "2026-12-28T23:56:43-07:00"
   },
   {
    "date": "2026-12-28",
@@ -4124,7 +4124,7 @@
    "arr_delay_min": -8,
    "outcome": "on_time",
    "metar": "METAR CYCG 281900Z 14002KT 15SM FEW001 FEW018 FEW027 BKN120 BKN240 M00/M00 A2996 RMK ST1SC1SC1AC4CI1 ST TR MIFG OVR RVR S-W SLP166",
-   "recorded_at": "2026-12-28T21:11:03-07:00"
+   "recorded_at": "2026-12-28T23:56:43-07:00"
   }
  ]
 }
