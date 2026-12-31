@@ -4217,8 +4217,8 @@
    "dep_delay_min": null,
    "arr_delay_min": null,
    "outcome": "cancelled",
-   "recorded_at": "2026-12-31T07:20:36-07:00",
-   "metar": null
+   "metar": "METAR CYCG 311800Z 00000KT 15SM FEW003 FEW006 BKN048 BKN071 02/01 A2977 RMK SF1SF1SC5AC2 SF TR SF TR TR LO CLD DNWND RWY33 SLP100",
+   "recorded_at": "2026-12-31T12:14:14-07:00"
   },
   {
    "date": "2026-12-31",
@@ -4240,8 +4240,8 @@
    "dep_delay_min": null,
    "arr_delay_min": null,
    "outcome": "cancelled",
-   "recorded_at": "2026-12-31T07:20:36-07:00",
-   "metar": null
+   "metar": "METAR CYCG 311900Z VRB02KT 15SM FEW007 FEW038 BKN051 BKN067 BKN120 03/01 A2977 RMK SF1SC1SC5AC1AC1 SF TR SC TR SLP098",
+   "recorded_at": "2026-12-31T12:14:14-07:00"
   }
  ]
 }
