@@ -1943,6 +1943,14 @@
    "text": "En route",
    "prev": null,
    "at": "2026-12-31T12:14:14-07:00"
+  },
+  {
+   "date": "2026-12-31",
+   "flight": "AC8377",
+   "status": "arrived",
+   "text": "Arrived at 13:07",
+   "prev": "en_route",
+   "at": "2026-12-31T17:36:38-07:00"
   }
  ]
 }
