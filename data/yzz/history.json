@@ -4264,7 +4264,7 @@
    "arr_delay_min": null,
    "outcome": "cancelled",
    "metar": "SPECI CYCG 011718Z VRB02KT 1/8SM FG VV002 01/01 A2995 RMK FG8 SLP163",
-   "recorded_at": "2027-01-01T19:35:06-07:00"
+   "recorded_at": "2027-01-01T22:54:32-07:00"
   },
   {
    "date": "2027-01-01",
@@ -4287,7 +4287,7 @@
    "arr_delay_min": null,
    "outcome": "cancelled",
    "metar": "METAR CYCG 011800Z 16003KT 1/8SM FG VV002 01/01 A2996 RMK FG8 SLP166",
-   "recorded_at": "2027-01-01T19:35:06-07:00"
+   "recorded_at": "2027-01-01T22:54:32-07:00"
   }
  ]
 }
